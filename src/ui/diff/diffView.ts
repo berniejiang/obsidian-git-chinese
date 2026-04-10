@@ -38,7 +38,7 @@ export default class DiffView extends ItemView {
             let fileName = this.state.bFile.split("/").last();
             if (fileName?.endsWith(".md")) fileName = fileName.slice(0, -3);
 
-            return `Diff: ${fileName}`;
+            return `差异：${fileName}`;
         }
         return DIFF_VIEW_CONFIG.name;
     }
@@ -129,7 +129,7 @@ export default class DiffView extends ItemView {
                     });
                     div.createEl("br");
                     div.createSpan({
-                        text: "File not found: " + this.state.bFile,
+                        text: "文件未找到：" + this.state.bFile,
                     });
                 }
             } finally {

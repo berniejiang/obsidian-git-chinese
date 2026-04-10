@@ -43,7 +43,7 @@ export function handleContextMenu(
 function addCopyHashMenuItem(commit: CtxMenuCommitInfo, menu: Menu) {
     menu.addItem((item) =>
         item
-            .setTitle("Copy commit hash")
+            .setTitle("复制提交哈希")
             .setIcon("copy")
             .setSection("obs-git-line-author-copy")
             .onClick((_e) => navigator.clipboard.writeText(commit.hash))
@@ -67,17 +67,17 @@ function addConfigurableLineAuthorSettings(
     const defaultValue = DEFAULT_SETTINGS.lineAuthor[key];
 
     if (key === "showCommitHash") {
-        title = "Show commit hash";
+        title = "显示提交哈希";
         actionNewValue = <LineAuthorSettings["showCommitHash"]>currentValue;
     } else if (key === "authorDisplay") {
         const showOption = settings.lastShownAuthorDisplay ?? defaultValue;
-        title = "Show author " + (currentlyShown ? currentValue : showOption);
+        title = "显示作者 " + (currentlyShown ? currentValue : showOption);
         actionNewValue = currentlyShown ? "hide" : showOption;
     } else if (key === "dateTimeFormatOptions") {
         const showOption =
             settings.lastShownDateTimeFormatOptions ?? defaultValue;
-        title = "Show " + (currentlyShown ? currentValue : showOption);
-        title += !title.contains("date") ? " date" : "";
+        title = "显示 " + (currentlyShown ? currentValue : showOption);
+        title += !title.contains("date") ? " 日期" : "";
         actionNewValue = currentlyShown ? "hide" : showOption;
     } else {
         impossibleBranch(key);

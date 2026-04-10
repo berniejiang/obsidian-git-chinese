@@ -91,7 +91,7 @@
                 {#if fileOpenableInObsidian(diff.vaultPath, view.app)}
                     <div
                         data-icon="go-to-file"
-                        aria-label="Open File"
+                        aria-label="打开文件"
                         bind:this={buttons[0]}
                         onauxclick={open}
                         onclick={open}

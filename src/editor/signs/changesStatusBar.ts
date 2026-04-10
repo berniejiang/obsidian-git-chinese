@@ -12,7 +12,7 @@ export class ChangesStatusBar {
             statusBarEl.addClass("git-changes-status-bar-colored");
         }
 
-        statusBarEl.setAttr("aria-label", "Git diff of the current editor");
+        statusBarEl.setAttr("aria-label", "当前编辑器的 Git 差异");
         this.statusBarEl.setAttribute("data-tooltip-position", "top");
         plugin.app.workspace.on("active-leaf-change", (leaf) => {
             if (

@@ -141,7 +141,7 @@
                             {#if fileType == FileType.staged}
                                 <div
                                     data-icon="minus"
-                                    aria-label="Unstage"
+                                    aria-label="取消暂存"
                                     onclick={(event) =>
                                         unstage(event, entity.path)}
                                     class="clickable-icon"
@@ -167,7 +167,7 @@
                             {:else}
                                 <div
                                     data-icon="undo"
-                                    aria-label="Discard"
+                                    aria-label="放弃"
                                     onclick={(event) => discard(event, entity)}
                                     class="clickable-icon"
                                 >
@@ -189,7 +189,7 @@
                                 </div>
                                 <div
                                     data-icon="plus"
-                                    aria-label="Stage"
+                                    aria-label="暂存"
                                     onclick={(event) =>
                                         stage(event, entity.path)}
                                     class="clickable-icon"

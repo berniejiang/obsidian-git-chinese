@@ -145,9 +145,9 @@ function createTooltip(
         return btn;
     };
 
-    const closeBtn = makeButton("x", "Close hunk");
-    const stageBtn = makeButton("plus", "Stage hunk");
-    const resetBtn = makeButton("undo", "Reset hunk");
+    const closeBtn = makeButton("x", "关闭代码块");
+    const stageBtn = makeButton("plus", "暂存代码块");
+    const resetBtn = makeButton("undo", "重置代码块");
 
     toolbar.appendChild(closeBtn);
     toolbar.appendChild(stageBtn);

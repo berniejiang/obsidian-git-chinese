@@ -63,11 +63,11 @@ export default class Tools {
 
             if (tooBigFiles.length > 0) {
                 this.plugin.displayError(
-                    `Aborted commit, because the following files are too big:\n- ${tooBigFiles
+                    `已中止提交，因为以下文件太大：\n- ${tooBigFiles
                         .map((e) => e.vaultPath)
                         .join(
                             "\n- "
-                        )}\nPlease remove them or add to .gitignore.`
+                        )}\n请删除这些文件或添加到 .gitignore。`
                 );
 
                 return true;
@@ -153,7 +153,7 @@ export default class Tools {
         if (command === undefined) return;
 
         this.plugin.promiseQueue.addTask(async () => {
-            const notice = new Notice(`Running '${command}'...`, 999_999);
+            const notice = new Notice(`正在运行 '${command}'...`, 999_999);
 
             try {
                 const res = await gitManager.rawCommand(command);

@@ -13,10 +13,10 @@
         <div class="tree-item nav-file">
             <div
                 class="tree-item-self nav-file-title"
-                aria-label={"And " + (files.length - 500) + " more files"}
+                aria-label={"还有 " + (files.length - 500) + " 个文件"}
             >
                 <div class="tree-item-inner nav-file-title-content">
-                    {"And " + (files.length - 500) + " more files"}
+                    {"还有 " + (files.length - 500) + " 个文件"}
                 </div>
             </div>
         </div>
